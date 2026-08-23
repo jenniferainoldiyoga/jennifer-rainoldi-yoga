@@ -18,11 +18,11 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="nav-menu" class="nav-menu">
-        <a href="#calendar" data-i18n="nav.calendar">Calendario</a>
-        <a href="#pricing" data-i18n="nav.pricing">Pacchetti</a>
-        <a href="#bookyway" data-i18n="nav.bookyway">Prenota</a>
-        <a href="#gift" data-i18n="nav.gift">Dono</a>
-        <a href="#contact" data-i18n="nav.contact">Contatti</a>
+        <a href="#calendar" data-reveal="calendar" data-i18n="nav.calendar">Calendario</a>
+        <a href="#pricing" data-reveal="pricing regolamento faq" data-i18n="nav.pricing">Pacchetti</a>
+        <a href="#bookyway" data-reveal="bookyway" data-i18n="nav.bookyway">Prenota</a>
+        <a href="#gift" data-reveal="gift" data-i18n="nav.gift">Dono</a>
+        <a href="#contact" data-reveal="contact" data-i18n="nav.contact">Contatti</a>
         <div class="lang-toggle">
           <button data-lang="it" type="button">IT</button>
           <button data-lang="en" type="button">EN</button>
@@ -60,13 +60,13 @@
       </div>
     </section>
 
-    <section id="calendar" class="calendar">
+    <section id="calendar" class="calendar" hidden>
       <h2 data-i18n="calendar.heading">Calendario Lezioni</h2>
       <img src="assets/weekly-schedule.png" alt="Orario settimanale delle lezioni di yoga" class="calendar-image" data-i18n-alt="calendar.imageAlt" />
       <a class="button button--secondary calendar-download" href="assets/weekly-schedule.png" download="orario-lezioni-jennifer-rainoldi.png" data-i18n="calendar.download">Scarica il Calendario</a>
     </section>
 
-    <section id="pricing" class="pricing">
+    <section id="pricing" class="pricing" hidden>
       <div class="container">
         <h2 data-i18n="pricing.heading">Pacchetti & Abbonamenti</h2>
         <p data-i18n="pricing.intro">Trova il percorso più adatto a te.</p>
@@ -79,7 +79,7 @@
       </div>
     </section>
 
-    <section id="regolamento" class="regolamento">
+    <section id="regolamento" class="regolamento" hidden>
       <div class="container">
         <h2 data-i18n="regolamento.heading">Regolamento</h2>
         <p class="regolamento-intro" data-i18n="regolamento.intro">Stagione 2026</p>
@@ -96,7 +96,7 @@
       </div>
     </section>
 
-    <section id="faq" class="faq-section">
+    <section id="faq" class="faq-section" hidden>
       <div class="container">
         <h2 data-i18n="faq.heading">Domande Frequenti</h2>
         <p class="section-toggle-wrap">
@@ -108,7 +108,7 @@
       </div>
     </section>
 
-    <section id="bookyway" class="bookyway">
+    <section id="bookyway" class="bookyway" hidden>
       <div class="container">
         <h2 data-i18n="bookyway.heading">Prenota su Bookyway</h2>
         <p data-i18n="bookyway.body">Consulta gli orari disponibili e prenota il tuo posto direttamente su Bookyway.</p>
@@ -117,7 +117,7 @@
       </div>
     </section>
 
-    <section id="gift" class="gift">
+    <section id="gift" class="gift" hidden>
       <div class="container">
         <h2 data-i18n="gift.heading">🎁 MINI Pratica Serale</h2>
         <p data-i18n="gift.body">Un piccolo regalo per te: una mini pratica serale gratuita, disponibile su YouTube.</p>
@@ -133,7 +133,7 @@
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section id="contact" class="contact" hidden>
       <div class="container">
         <h2 data-i18n="contact.heading">Contatti</h2>
         <p data-i18n="contact.body">Hai domande? Scrivimi, sarò felice di risponderti.</p>

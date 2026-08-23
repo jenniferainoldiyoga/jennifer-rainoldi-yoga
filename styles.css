@@ -56,14 +56,16 @@ html {
 body {
   margin: 0;
   font-family: "Kreon", Georgia, "Times New Roman", serif;
+  font-weight: 300;
+  font-size: 1.05rem;
   color: var(--color-text);
   background: var(--color-bg);
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
 h1, h2, h3, h4 {
   font-family: "Unbounded", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.35;
   margin: 0 0 0.6em;
   color: var(--color-accent-dark);
@@ -216,16 +218,46 @@ a {
 }
 
 .hero {
+  position: relative;
+  overflow: hidden;
   padding: 140px 0 120px;
   min-height: 80vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
+  scroll-margin-top: 90px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   background-image: linear-gradient(rgba(30, 24, 16, 0.5), rgba(30, 24, 16, 0.5)), url("assets/hero-photo.jpg");
   background-size: cover;
   background-position: center 45%;
-  scroll-margin-top: 90px;
+  animation: heroZoom 22s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes heroZoom {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::before {
+    animation: none;
+  }
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-inner h1 {
@@ -236,6 +268,7 @@ a {
   color: #fff;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
   white-space: pre-line;
+  animation: heroFadeUp 1s ease-out both;
 }
 
 .hero-ctas {
@@ -243,6 +276,25 @@ a {
   justify-content: center;
   gap: 16px;
   flex-wrap: wrap;
+  animation: heroFadeUp 1s ease-out 0.2s both;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-inner h1,
+  .hero-ctas {
+    animation: none;
+  }
 }
 
 .hero .button--secondary {
@@ -257,6 +309,25 @@ a {
 section {
   padding: 72px 0;
   scroll-margin-top: 90px;
+}
+
+.reveal-fade {
+  animation: sectionFadeIn 0.4s ease;
+}
+
+@keyframes sectionFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-fade {
+    animation: none;
+  }
 }
 
 #storia,

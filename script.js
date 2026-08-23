@@ -82,26 +82,34 @@ function initPricingExpanders(container) {
   });
 }
 
-function toggleReveal(targetId) {
-  const target = document.getElementById(targetId);
-  if (!target) return;
-  const wasHidden = target.hidden;
-  target.hidden = !wasHidden;
-  document.querySelectorAll(`[data-reveal="${targetId}"]`).forEach((trigger) => {
+function toggleReveal(targetIds) {
+  const targets = targetIds.map((id) => document.getElementById(id)).filter(Boolean);
+  if (targets.length === 0) return;
+  const wasHidden = targets[0].hidden;
+  targets.forEach((target) => {
+    target.hidden = !wasHidden;
+  });
+  const groupKey = targetIds.join(" ");
+  document.querySelectorAll(`[data-reveal="${groupKey}"]`).forEach((trigger) => {
     trigger.setAttribute("aria-expanded", String(wasHidden));
   });
   if (wasHidden) {
+    targets.forEach((target) => {
+      target.classList.add("reveal-fade");
+      target.addEventListener("animationend", () => target.classList.remove("reveal-fade"), { once: true });
+    });
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    target.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+    targets[0].scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
   }
 }
 
 function initRevealToggles() {
   document.querySelectorAll("[data-reveal]").forEach((trigger) => {
+    const targetIds = trigger.getAttribute("data-reveal").split(/\s+/).filter(Boolean);
     trigger.setAttribute("aria-expanded", "false");
     trigger.addEventListener("click", (event) => {
       event.preventDefault();
-      toggleReveal(trigger.getAttribute("data-reveal"));
+      toggleReveal(targetIds);
     });
   });
 }
