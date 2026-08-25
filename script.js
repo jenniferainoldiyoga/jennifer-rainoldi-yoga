@@ -147,12 +147,14 @@ function initMobileNav() {
 }
 
 const POPUP_STORAGE_KEY = "jay-popup-dismissed";
+const POPUP_LAST_DAY = new Date("2026-09-19T00:00:00");
 
 function initPopup() {
   const overlay = document.getElementById("popup-overlay");
   const closeBtn = document.getElementById("popup-close");
   const ctaLink = document.getElementById("popup-cta");
   if (!overlay || !closeBtn || !ctaLink) return;
+  if (new Date() >= POPUP_LAST_DAY) return;
 
   function openPopup() {
     overlay.classList.add("popup-visible");
