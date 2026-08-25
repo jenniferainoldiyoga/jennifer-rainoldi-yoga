@@ -1,13 +1,11 @@
 export const translations = {
   it: {
     nav: {
-      calendar: "Calendario",
       pricing: "Pacchetti",
       regolamento: "Regolamento",
-      signup: "Iscriviti",
+      faq: "FAQ",
       bookyway: "Prenota",
       gift: "Un Regalo per Te",
-      contact: "Contatti",
     },
     hero: {
       tagline:
@@ -97,13 +95,11 @@ export const translations = {
   },
   en: {
     nav: {
-      calendar: "Schedule",
       pricing: "Packages",
       regolamento: "Studio Rules",
-      signup: "Sign Up",
+      faq: "FAQ",
       bookyway: "Book",
       gift: "A Gift for You",
-      contact: "Contact",
     },
     hero: {
       tagline:
