@@ -3,8 +3,10 @@ export const translations = {
     nav: {
       calendar: "Calendario",
       pricing: "Pacchetti",
+      regolamento: "Regolamento",
+      signup: "Iscriviti",
       bookyway: "Prenota",
-      gift: "Dono",
+      gift: "Un Regalo per Te",
       contact: "Contatti",
     },
     hero: {
@@ -22,10 +24,10 @@ export const translations = {
         "Attraverso pratiche diverse accompagno ogni persona nel proprio percorso, rispettando il corpo, i suoi tempi e le sue possibilità.",
       approccioTeachLabel: "Insegno:",
       approccioStyles: [
-        "Hatha Yoga, per sviluppare stabilità, consapevolezza e armonia tra respiro e movimento",
-        "Vinyasa Yoga, per esplorare il fluire della pratica attraverso sequenze dinamiche e presenti",
-        "Yin Yoga e Restorative Yoga, per coltivare rilassamento, ascolto profondo e rigenerazione",
-        "Ashtanga Yoga, per una pratica strutturata, intensa e trasformativa",
+        "<strong>Hatha Yoga</strong>, per sviluppare stabilità, consapevolezza e armonia tra respiro e movimento",
+        "<strong>Vinyasa Yoga</strong>, per esplorare il fluire della pratica attraverso sequenze dinamiche e presenti",
+        "<strong>Yin Yoga e Restorative Yoga</strong>, per coltivare rilassamento, ascolto profondo e rigenerazione",
+        "<strong>Ashtanga Yoga</strong>, per una pratica strutturata, intensa e trasformativa",
       ],
       approccioBreath:
         "Respiro e Meditazione sono parte integrante di ogni pratica, un invito a lasciare andare, sentire e ritornare in contatto con il proprio sé.",
@@ -43,7 +45,6 @@ export const translations = {
       perks: [
         "Lezione online gratuita del lunedì mattina (esclusi pacchetti flessibili e percorso introduzione)",
         "Libertà di scegliere i giorni di frequenza",
-        "Possibilità di praticare in presenza oppure online (lunedì mattina)",
         "Con il primo abbonamento riceverai in omaggio la <strong>tote bag dello studio</strong>",
         "Chi sceglie il Percorso Semestrale riceve il <strong>10% di sconto sui workshop</strong>",
       ],
@@ -84,13 +85,24 @@ export const translations = {
       location: "Sondrio, Italia",
       rights: "Tutti i diritti riservati.",
     },
+    popup: {
+      kicker: "Ti Aspetto in Studio",
+      subtitle: "Settimana Prova Gratuita",
+      pill: "Dal 14 Settembre",
+      desc: "Vieni a conoscere la pratica, senza impegno.",
+      cta: "Scopri di Più",
+      fineprint: "Nessuna esperienza richiesta — vieni come sei.",
+      close: "Chiudi",
+    },
   },
   en: {
     nav: {
       calendar: "Schedule",
       pricing: "Packages",
+      regolamento: "Studio Rules",
+      signup: "Sign Up",
       bookyway: "Book",
-      gift: "Gift",
+      gift: "A Gift for You",
       contact: "Contact",
     },
     hero: {
@@ -108,10 +120,10 @@ export const translations = {
         "Through different practices I accompany each person on their own path, respecting the body, its timing, and its possibilities.",
       approccioTeachLabel: "I teach:",
       approccioStyles: [
-        "Hatha Yoga, to develop stability, awareness, and harmony between breath and movement",
-        "Vinyasa Yoga, to explore the flow of practice through dynamic, present sequences",
-        "Yin Yoga and Restorative Yoga, to cultivate relaxation, deep listening, and regeneration",
-        "Ashtanga Yoga, for a structured, intense, and transformative practice",
+        "<strong>Hatha Yoga</strong>, to develop stability, awareness, and harmony between breath and movement",
+        "<strong>Vinyasa Yoga</strong>, to explore the flow of practice through dynamic, present sequences",
+        "<strong>Yin Yoga and Restorative Yoga</strong>, to cultivate relaxation, deep listening, and regeneration",
+        "<strong>Ashtanga Yoga</strong>, for a structured, intense, and transformative practice",
       ],
       approccioBreath:
         "Breath and Meditation are an integral part of every practice, an invitation to let go, to feel, and to reconnect with yourself.",
@@ -129,7 +141,6 @@ export const translations = {
       perks: [
         "Free online class every Monday morning (excludes flexible packages and the introduction path)",
         "Freedom to choose which days you attend",
-        "Practice in person or online (Monday mornings)",
         "With your first subscription you'll receive the <strong>studio tote bag</strong> as a gift",
         "Choosing the Semester Path gets you <strong>10% off workshops</strong>",
       ],
@@ -169,6 +180,15 @@ export const translations = {
     footer: {
       location: "Sondrio, Italy",
       rights: "All rights reserved.",
+    },
+    popup: {
+      kicker: "Join Me in the Studio",
+      subtitle: "Free Trial Week",
+      pill: "From September 14",
+      desc: "Come try the practice, no commitment.",
+      cta: "Learn More",
+      fineprint: "No experience required — come as you are.",
+      close: "Close",
     },
   },
 };
@@ -227,11 +247,11 @@ export const pricingGroups = [
       },
       {
         id: "single",
-        name: { it: "Lezione Singola", en: "Single Class" },
+        name: { it: "Lezione Singola — Drop-In", en: "Single Class — Drop-In" },
         price: "20€",
         details: {
-          it: ["Senza abbonamento."],
-          en: ["No subscription required."],
+          it: ["Senza abbonamento.", "Ti offre l'opportunità di partecipare alla singola lezione."],
+          en: ["No subscription required.", "Gives you the chance to join a single class."],
         },
       },
       {
@@ -310,8 +330,8 @@ export const pricingGroups = [
         name: { it: "Strong", en: "Strong" },
         price: "252€",
         details: {
-          it: ["Ingressi illimitati", "In presenza oppure online"],
-          en: ["Unlimited entries", "In-person or online"],
+          it: ["Ingressi illimitati"],
+          en: ["Unlimited entries"],
         },
         description: {
           it: "Per chi desidera vivere lo yoga con continuità, senza vincoli sul numero di lezioni. Pratica liberamente, in presenza oppure online, seguendo i tuoi tempi e le tue esigenze.",
@@ -416,10 +436,10 @@ export const regolamentoGroups = [
     heading: { it: "Rimborsi e Cessione", en: "Refunds and Transfers" },
     items: {
       it: [
-        "L'abbonamento ed i carnet non potranno essere rimborsati, ma potranno essere ceduti a terzi, previa comunicazione.",
+        "<strong>L'abbonamento ed i carnet non potranno essere rimborsati, ma potranno essere ceduti a terzi, previa comunicazione.</strong>",
       ],
       en: [
-        "Subscriptions and class packs cannot be refunded, but can be transferred to someone else after letting me know.",
+        "<strong>Subscriptions and class packs cannot be refunded, but can be transferred to someone else after letting me know.</strong>",
       ],
     },
   },
@@ -466,6 +486,22 @@ export const faqGroups = [
         a: {
           it: "Le lezioni in presenza vanno dal 21 settembre al 28 novembre, e riprendono dall'11 gennaio fino a giugno. Dal 29 novembre al 10 gennaio è il mio periodo di pausa: la pratica continua online.",
           en: "In-person classes run from September 21 to November 28, and resume from January 11 through June. From November 29 to January 10 is my break: practice continues online.",
+        },
+      },
+    ],
+  },
+  {
+    id: "pratica",
+    heading: { it: "La Pratica", en: "The Practice" },
+    items: [
+      {
+        q: {
+          it: "Che differenza c'è tra Ashtanga Mysore e Guidata?",
+          en: "What's the difference between Ashtanga Mysore and a Guided class?",
+        },
+        a: {
+          it: "L'Ashtanga Yoga si può praticare in due modi diversi.<br><br>Mysore è la pratica individuale: ognuno esegue la propria sequenza al proprio ritmo mentre l'insegnante segue i praticanti uno per volta, correggendo e insegnando passo dopo passo. È il modo tradizionale in cui viene tramandato l'Ashtanga, adatto sia a chi inizia sia a chi pratica da tempo, perché ognuno avanza secondo i propri tempi.<br><br>Classe guidata è invece la pratica di gruppo: l'insegnante conduce tutti i praticanti insieme, scandendo i conteggi in sanscrito. È pensata per chi già conosce la sequenza e vuole vivere l'energia condivisa della pratica in gruppo.<br><br>Non esiste un modo giusto o sbagliato: sono due esperienze complementari.<br><br><em>«ASHTANGA, Mysore Style, ti sembra troppo avanzato? È il contrario.»</em><br><br>Molti pensano che il Mysore Style sia riservato a praticanti esperti, ma è vero l'opposto: è il modo più naturale per iniziare l'Ashtanga Yoga.<br><br>Non c'è nessuna sequenza da conoscere già, nessun passo da \"tenere il ritmo\" con gli altri, nessun confronto. Si parte dalle prime posizioni, una alla volta, e si aggiunge il resto solo quando il corpo è pronto — con i tempi di ciascuno, mai imposti dall'esterno.<br><br>L'insegnante è al tuo fianco fin dal primo respiro: ti guida, ti corregge, ti sostiene. Non sei mai solo, anche se pratichi al tuo ritmo.<br><br>Non serve esperienza. Serve solo la voglia di iniziare.<br><br><em>Lascia la mente fuori dalla porta. Il corpo sa già cosa fare.</em>",
+          en: "Ashtanga Yoga can be practiced in two different ways.<br><br>Mysore is the individual practice: each person moves through their own sequence at their own pace while the teacher works with practitioners one at a time, correcting and teaching step by step. It's the traditional way Ashtanga has been passed down, suited to beginners and long-time practitioners alike, since everyone progresses at their own pace.<br><br>Guided class, on the other hand, is the group practice: the teacher leads all practitioners together, counting in Sanskrit. It's meant for those who already know the sequence and want to experience the shared energy of practicing in a group.<br><br>There's no right or wrong way: they're two complementary experiences.<br><br><em>«Is Ashtanga Mysore Style too advanced for you? It's the opposite.»</em><br><br>Many think Mysore Style is reserved for experienced practitioners, but the truth is the opposite: it's the most natural way to start Ashtanga Yoga.<br><br>There's no sequence you need to already know, no pace to \"keep up\" with others, no comparison. You start with the first postures, one at a time, and add the rest only when your body is ready — at your own pace, never imposed from outside.<br><br>The teacher is by your side from your very first breath: guiding, correcting, supporting you. You're never alone, even while practicing at your own pace.<br><br>No experience needed. Just the desire to begin.<br><br><em>Leave your mind at the door. The body already knows what to do.</em>",
         },
       },
     ],

@@ -22,6 +22,14 @@ function applyLanguage(lang) {
     }
   });
 
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+    const path = el.getAttribute("data-i18n-aria-label");
+    const value = getNested(translations[lang], path);
+    if (value !== undefined) {
+      el.setAttribute("aria-label", value);
+    }
+  });
+
   document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
     const path = el.getAttribute("data-i18n-alt");
     const value = getNested(translations[lang], path);
@@ -138,12 +146,54 @@ function initMobileNav() {
   });
 }
 
+const POPUP_STORAGE_KEY = "jay-popup-dismissed";
+
+function initPopup() {
+  const overlay = document.getElementById("popup-overlay");
+  const closeBtn = document.getElementById("popup-close");
+  const ctaLink = document.getElementById("popup-cta");
+  if (!overlay || !closeBtn || !ctaLink) return;
+
+  function openPopup() {
+    overlay.classList.add("popup-visible");
+  }
+
+  function closePopup() {
+    overlay.classList.remove("popup-visible");
+    try {
+      sessionStorage.setItem(POPUP_STORAGE_KEY, "1");
+    } catch (error) {
+      // sessionStorage unavailable (e.g. private browsing) — popup will just reopen next load
+    }
+  }
+
+  closeBtn.addEventListener("click", closePopup);
+  overlay.addEventListener("click", (event) => {
+    if (event.target === overlay) closePopup();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closePopup();
+  });
+  ctaLink.addEventListener("click", closePopup);
+
+  let alreadyShown = false;
+  try {
+    alreadyShown = sessionStorage.getItem(POPUP_STORAGE_KEY) === "1";
+  } catch (error) {
+    // sessionStorage unavailable — treat as not yet shown
+  }
+  if (!alreadyShown) {
+    setTimeout(openPopup, 1200);
+  }
+}
+
 function init() {
   const savedLang = localStorage.getItem(STORAGE_KEY);
   const initialLang = savedLang === "en" ? "en" : "it";
   initLanguageToggle();
   initMobileNav();
   initRevealToggles();
+  initPopup();
   applyLanguage(initialLang);
 }
 
