@@ -542,8 +542,8 @@ export const faqGroups = [
           en: "If I decide to start after September 21, how does my subscription work?",
         },
         a: {
-          it: "Il prezzo viene calcolato sulle lezioni ancora disponibili fino al 28 novembre, in base alla formula scelta (1 lezione, 2 lezioni a settimana o illimitato). <em>L'illimitato resta invariato, senza ricalcolo.</em>",
-          en: "The price is calculated on the classes still available until November 28, based on the plan chosen (1 class, 2 classes a week, or unlimited). <em>The unlimited plan stays the same, with no recalculation.</em>",
+          it: "Il prezzo viene calcolato sulle lezioni ancora disponibili fino al 28 novembre, in base alla formula scelta (1 lezione, 2 lezioni a settimana o illimitato).",
+          en: "The price is calculated on the classes still available until November 28, based on the plan chosen (1 class, 2 classes a week, or unlimited).",
         },
       },
       {
