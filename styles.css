@@ -863,6 +863,22 @@ details.faq summary:hover {
   color: var(--color-muted);
 }
 
+.eventi {
+  text-align: center;
+}
+
+.eventi p {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.eventi-note {
+  margin-bottom: 16px;
+  font-style: italic;
+  color: var(--color-muted);
+}
+
 .gift {
   text-align: center;
 }
