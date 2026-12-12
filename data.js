@@ -5,6 +5,7 @@ export const translations = {
       regolamento: "Regolamento",
       faq: "FAQ",
       bookyway: "Prenota",
+      eventi: "Eventi",
       gift: "Un Regalo per Te",
     },
     hero: {
@@ -67,6 +68,12 @@ export const translations = {
       note: "Effettua il login (o registrati) su Bookyway per vedere gli orari disponibili e prenotare.",
       cta: "Vai a Bookyway",
     },
+    eventi: {
+      heading: "Eventi",
+      body: "Workshop, ritiri e pratiche speciali: qui troverai i prossimi appuntamenti.",
+      note: "Al momento non ci sono eventi in programma. Seguimi su Instagram per non perdere le prossime date!",
+      cta: "Seguimi su Instagram",
+    },
     gift: {
       heading: "🎁 MINI Pratica Serale",
       body: "Un piccolo regalo per te: una mini pratica serale gratuita, disponibile su YouTube.",
@@ -99,6 +106,7 @@ export const translations = {
       regolamento: "Studio Rules",
       faq: "FAQ",
       bookyway: "Book",
+      eventi: "Events",
       gift: "A Gift for You",
     },
     hero: {
@@ -160,6 +168,12 @@ export const translations = {
       body: "Check available times and book your spot directly on Bookyway.",
       note: "Log in (or sign up) on Bookyway to see available times and book.",
       cta: "Go to Bookyway",
+    },
+    eventi: {
+      heading: "Events",
+      body: "Workshops, retreats and special practices: upcoming dates will be listed here.",
+      note: "There are no events scheduled at the moment. Follow me on Instagram so you don't miss the next dates!",
+      cta: "Follow me on Instagram",
     },
     gift: {
       heading: "🎁 MINI Evening Practice",
