@@ -43,9 +43,9 @@ export const translations = {
       perksIntro: "Tutti gli abbonamenti includono:",
       perks: [
         "Lezione online gratuita del lunedì mattina (esclusi pacchetti flessibili e percorso introduzione)",
-        "Libertà di scegliere i giorni di frequenza",
+        "Libertà di scegliere liberamente i tuoi ingressi",
         "Chi sceglie il Percorso di Trasformazione riceve il <strong>10% di sconto sui workshop</strong>",
-        "<strong>Ogni pacchetto comprende una settimana in più in omaggio, da usare per recuperare un'assenza. I recuperi vanno utilizzati entro la scadenza del pacchetto.</strong>",
+        "<strong>Ogni abbonamento bimestrale comprende all'incirca una settimana in più in omaggio per eventuali recuperi</strong>, da utilizzare entro la scadenza dell'abbonamento.",
       ],
     },
     calendar: {
@@ -144,9 +144,9 @@ export const translations = {
       perksIntro: "All subscriptions include:",
       perks: [
         "Free online class every Monday morning (excludes flexible packages and the introduction path)",
-        "Freedom to choose which days you attend",
+        "Freedom to choose your classes as you like",
         "Choosing the Transformation Path gets you <strong>10% off workshops</strong>",
-        "<strong>Every package includes one extra week free, to make up for a missed class. Makeup classes must be used before the package expires.</strong>",
+        "<strong>Every two-month subscription includes roughly one extra week free for any makeup classes</strong>, to be used before the subscription expires.",
       ],
     },
     calendar: {
@@ -418,15 +418,15 @@ export const regolamentoGroups = [
     heading: { it: "Recuperi", en: "Makeup Classes" },
     items: {
       it: [
-        "<strong>Ogni pacchetto comprende una settimana in più in omaggio, da usare per recuperare un'assenza. I recuperi vanno utilizzati entro la scadenza del pacchetto.</strong>",
-        "Tutti gli abbonamenti danno la possibilità di scegliere liberamente gli ingressi settimanali: pertanto non sono contemplati i recuperi.",
+        "<strong>Ogni abbonamento bimestrale comprende all'incirca una settimana in più in omaggio per eventuali recuperi</strong>, da utilizzare entro la scadenza dell'abbonamento.",
+        "Tutti gli abbonamenti danno la possibilità di scegliere liberamente gli ingressi settimanali.",
         "È responsabilità di ogni partecipante gestire in modo ottimale il proprio abbonamento.",
         "La lezione del lunedì online è aperta a tutti ed è <strong>gratuita</strong> (non scala crediti), diventando una modalità di recupero (da prenotare comunque con l'app).",
         "Se le classi dovessero essere annullate dall'insegnante, saranno recuperate.",
       ],
       en: [
-        "<strong>Every package includes one extra week free, to make up for a missed class. Makeup classes must be used before the package expires.</strong>",
-        "All subscriptions let you freely choose your weekly classes, so makeup classes are not offered.",
+        "<strong>Every two-month subscription includes roughly one extra week free for any makeup classes</strong>, to be used before the subscription expires.",
+        "All subscriptions let you freely choose your weekly classes.",
         "It is each participant's responsibility to manage their own subscription optimally.",
         "The Monday online class is open to everyone and is <strong>free</strong> (it doesn't use up credits), becoming a gentle way to make up for a missed class (still to be booked via the app).",
         "If a class is cancelled by the teacher, it will be made up.",
@@ -591,8 +591,8 @@ export const faqGroups = [
       {
         q: { it: "Se salto una lezione, posso recuperarla?", en: "If I miss a class, can I make it up?" },
         a: {
-          it: "Puoi scegliere liberamente i tuoi ingressi settimanali, quindi non sono previsti recuperi. Il lunedì online è gratuito e aperto a tutti (non consuma crediti): un modo dolce per recuperare, prenotandolo comunque tramite app.",
-          en: "You can freely choose your weekly classes, so makeup classes aren't offered. Monday's online class is free and open to everyone (it doesn't use credits): a gentle way to catch up, still booked through the app.",
+          it: "Puoi scegliere liberamente i tuoi ingressi settimanali e ogni abbonamento bimestrale comprende all'incirca una settimana in più in omaggio per eventuali recuperi, da utilizzare entro la scadenza. Inoltre il lunedì online è gratuito e aperto a tutti (non consuma crediti): un modo dolce per recuperare, prenotandolo comunque tramite app.",
+          en: "You can freely choose your weekly classes, and every two-month subscription includes roughly one extra week free for any makeup classes, to be used before it expires. Also, Monday's online class is free and open to everyone (it doesn't use credits): a gentle way to catch up, still booked through the app.",
         },
       },
       {
