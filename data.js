@@ -44,8 +44,8 @@ export const translations = {
       perks: [
         "Lezione online gratuita del lunedì mattina (esclusi pacchetti flessibili e percorso introduzione)",
         "Libertà di scegliere i giorni di frequenza",
-        "Con il primo abbonamento riceverai in omaggio la <strong>tote bag dello studio</strong>",
-        "Chi sceglie il Percorso Semestrale riceve il <strong>10% di sconto sui workshop</strong>",
+        "Chi sceglie il Percorso di Trasformazione riceve il <strong>10% di sconto sui workshop</strong>",
+        "<strong>Ogni pacchetto comprende una settimana in più in omaggio, da usare per recuperare un'assenza. I recuperi vanno utilizzati entro la scadenza del pacchetto.</strong>",
       ],
     },
     calendar: {
@@ -145,8 +145,8 @@ export const translations = {
       perks: [
         "Free online class every Monday morning (excludes flexible packages and the introduction path)",
         "Freedom to choose which days you attend",
-        "With your first subscription you'll receive the <strong>studio tote bag</strong> as a gift",
-        "Choosing the Semester Path gets you <strong>10% off workshops</strong>",
+        "Choosing the Transformation Path gets you <strong>10% off workshops</strong>",
+        "<strong>Every package includes one extra week free, to make up for a missed class. Makeup classes must be used before the package expires.</strong>",
       ],
     },
     calendar: {
@@ -212,31 +212,29 @@ export const pricingGroups = [
         id: "semester",
         name: { it: "Percorso di Trasformazione", en: "Transformation Path" },
         badge: { it: "⏳ Offerta a Tempo Limitato", en: "⏳ Limited-Time Offer" },
-        price: "580€",
-        originalPrice: "756€",
+        price: "490€",
+        originalPrice: "600€",
         deadline: {
-          it: "Offerta valida per iscrizioni entro il 30 settembre.",
-          en: "Offer valid for sign-ups by September 30.",
+          it: "Offerta valida per iscrizioni entro l'11 gennaio.",
+          en: "Offer valid for sign-ups by January 11.",
         },
         details: {
           it: [
-            "Pratica illimitata per 6 mesi",
-            "Risparmi 176€ rispetto al valore pieno",
+            "Pratica illimitata per 5 mesi",
+            "Risparmi 110€ rispetto al prezzo pieno",
             "10% di sconto sui workshop",
-            "Tote bag in omaggio",
             "Lezione online inclusa",
           ],
           en: [
-            "Unlimited practice for 6 months",
-            "Save 176€ off full value",
+            "Unlimited practice for 5 months",
+            "Save 110€ off the full price",
             "10% off workshops",
-            "Free tote bag",
             "Online class included",
           ],
         },
         description: {
-          it: "Se senti il desiderio di dedicarti allo yoga con continuità, questo è il momento giusto per iniziare un percorso di 6 mesi che ti accompagnerà in un viaggio più profondo verso equilibrio, consapevolezza e crescita personale. Un periodo abbastanza lungo per creare continuità, approfondire la pratica e trasformare lo yoga in un'abitudine.",
-          en: "If you feel ready to commit to yoga with continuity, this is the right moment to begin a 6-month path that will guide you on a deeper journey toward balance, awareness, and personal growth. A period long enough to build consistency, deepen your practice, and turn yoga into a habit.",
+          it: "Se senti il desiderio di dedicarti allo yoga con continuità, questo è il momento giusto per iniziare un percorso di 5 mesi che ti accompagnerà in un viaggio più profondo verso equilibrio, consapevolezza e crescita personale. Un periodo abbastanza lungo per creare continuità, approfondire la pratica e trasformare lo yoga in un'abitudine.",
+          en: "If you feel ready to commit to yoga with continuity, this is the right moment to begin a 5-month path that will guide you on a deeper journey toward balance, awareness, and personal growth. A period long enough to build consistency, deepen your practice, and turn yoga into a habit.",
         },
         highlight: true,
       },
@@ -303,10 +301,10 @@ export const pricingGroups = [
   },
   {
     id: "season-2027",
-    title: { it: "Abbonamento Stagione 2027 – Gennaio – Giugno", en: "2027 Season Subscription – January – June" },
+    title: { it: "Abbonamenti Stagione 2027", en: "2027 Season Subscriptions" },
     note: {
-      it: "<strong>1° Bimestre:</strong> lun 11 gennaio – mer 10 marzo<br><strong>2° Bimestre:</strong> gio 11 marzo – lun 10 maggio<br><strong>Mensile:</strong> mar 11 maggio – ven 11 giugno",
-      en: "<strong>1st two-month period:</strong> Mon January 11 – Wed March 10<br><strong>2nd two-month period:</strong> Thu March 11 – Mon May 10<br><strong>Monthly:</strong> Tue May 11 – Fri June 11",
+      it: "<strong>1° Bimestre:</strong> 11 gennaio – 10 marzo<br><strong>2° Bimestre:</strong> 11 marzo – 10 maggio<br><strong>Mensile:</strong> 11 maggio – 11 giugno",
+      en: "<strong>1st two-month period:</strong> January 11 – March 10<br><strong>2nd two-month period:</strong> March 11 – May 10<br><strong>Monthly:</strong> May 11 – June 11",
     },
     plans: [
       {
@@ -338,7 +336,7 @@ export const pricingGroups = [
       {
         id: "strong",
         name: { it: "Strong", en: "Strong" },
-        price: "252€",
+        price: "232€",
         details: {
           it: ["Ingressi illimitati"],
           en: ["Unlimited entries"],
@@ -420,12 +418,14 @@ export const regolamentoGroups = [
     heading: { it: "Recuperi", en: "Makeup Classes" },
     items: {
       it: [
+        "<strong>Ogni pacchetto comprende una settimana in più in omaggio, da usare per recuperare un'assenza. I recuperi vanno utilizzati entro la scadenza del pacchetto.</strong>",
         "Tutti gli abbonamenti danno la possibilità di scegliere liberamente gli ingressi settimanali: pertanto non sono contemplati i recuperi.",
         "È responsabilità di ogni partecipante gestire in modo ottimale il proprio abbonamento.",
         "La lezione del lunedì online è aperta a tutti ed è <strong>gratuita</strong> (non scala crediti), diventando una modalità di recupero (da prenotare comunque con l'app).",
         "Se le classi dovessero essere annullate dall'insegnante, saranno recuperate.",
       ],
       en: [
+        "<strong>Every package includes one extra week free, to make up for a missed class. Makeup classes must be used before the package expires.</strong>",
         "All subscriptions let you freely choose your weekly classes, so makeup classes are not offered.",
         "It is each participant's responsibility to manage their own subscription optimally.",
         "The Monday online class is open to everyone and is <strong>free</strong> (it doesn't use up credits), becoming a gentle way to make up for a missed class (still to be booked via the app).",
