@@ -49,7 +49,8 @@ export const translations = {
     },
     calendar: {
       heading: "Calendario Lezioni",
-      openDayTitle: "Open Day Gratuiti — dal 7 al 9 Gennaio",
+      openDayTitle: "Open Day Gratuiti — dal 7 al 9 Gennaio 2027",
+      schedule: '<div class="popup-day"><p class="popup-day-date">7 Gennaio 2027</p><ul><li><span class="popup-time">18:00 – 19:15</span> Introduzione Ashtanga Vinyasa Yoga</li><li><span class="popup-time">19:45 – 20:55</span> Vinyasa Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">8 Gennaio 2027</p><ul><li><span class="popup-time">09:30 – 10:40</span> Hatha Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">9 Gennaio 2027</p><ul><li><span class="popup-time">19:00 – 20:10</span> Yin / Restorative Yoga</li></ul></div>',
       note: "Il calendario definitivo delle lezioni sarà pubblicato entro fine mese.",
     },
     regolamento: {
@@ -149,7 +150,8 @@ export const translations = {
     },
     calendar: {
       heading: "Class Schedule",
-      openDayTitle: "Free Open Days — January 7 – 9",
+      openDayTitle: "Free Open Days — January 7 – 9, 2027",
+      schedule: '<div class="popup-day"><p class="popup-day-date">January 7, 2027</p><ul><li><span class="popup-time">18:00 – 19:15</span> Introduction to Ashtanga Vinyasa Yoga</li><li><span class="popup-time">19:45 – 20:55</span> Vinyasa Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">January 8, 2027</p><ul><li><span class="popup-time">09:30 – 10:40</span> Hatha Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">January 9, 2027</p><ul><li><span class="popup-time">19:00 – 20:10</span> Yin / Restorative Yoga</li></ul></div>',
       note: "The final class schedule will be published by the end of the month.",
     },
     regolamento: {
