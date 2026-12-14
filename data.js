@@ -39,7 +39,7 @@ export const translations = {
       intro: "Trova il percorso più adatto a te.",
       signupNote: "Per iscriverti, compila il modulo:",
       signupCta: "Iscriviti Ora",
-      perksHeading: "I Tuoi Vantaggi",
+      perksHeading: "I TUOI VANTAGGI",
       perks: [
         "Lezione online gratuita del lunedì mattina (escluso pacchetto flessibile e percorso introduzione)",
         "Libertà di scegliere liberamente i tuoi ingressi",
@@ -139,7 +139,7 @@ export const translations = {
       intro: "Find the path that fits you best.",
       signupNote: "To sign up, fill out the form:",
       signupCta: "Sign Up Now",
-      perksHeading: "Your Perks",
+      perksHeading: "YOUR PERKS",
       perks: [
         "Free online class every Monday morning (excludes the flexible package and the introduction path)",
         "Freedom to choose your classes as you like",
@@ -429,11 +429,11 @@ export const regolamentoGroups = [
     },
     after: {
       it: [
-        "Per questo motivo le lezioni non utilizzate entro la scadenza dell'abbonamento non vengono rimborsate, prorogate né trasferite all'abbonamento successivo. Ognuno è responsabile di organizzare i propri ingressi per sfruttare al meglio l'abbonamento.",
+        "<strong>Per questo motivo le lezioni non utilizzate entro la scadenza dell'abbonamento non vengono rimborsate, prorogate né trasferite all'abbonamento successivo. Ognuno è responsabile di organizzare i propri ingressi per sfruttare al meglio l'abbonamento.</strong>",
         "<strong>Lezioni annullate dall'insegnante:</strong> vengono sempre recuperate.",
       ],
       en: [
-        "For this reason, classes not used before the subscription expires are not refunded, extended, or carried over to the next subscription. Everyone is responsible for planning their own classes to make the most of their subscription.",
+        "<strong>For this reason, classes not used before the subscription expires are not refunded, extended, or carried over to the next subscription. Everyone is responsible for planning their own classes to make the most of their subscription.</strong>",
         "<strong>Classes cancelled by the teacher:</strong> are always made up.",
       ],
     },
