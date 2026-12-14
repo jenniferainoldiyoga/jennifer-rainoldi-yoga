@@ -55,7 +55,7 @@ export const translations = {
     },
     regolamento: {
       heading: "Regolamento",
-      intro: "Stagione 2026",
+      intro: "Stagione 2027",
       cta: "Leggi il Regolamento",
     },
     faq: {
@@ -156,7 +156,7 @@ export const translations = {
     },
     regolamento: {
       heading: "Studio Rules",
-      intro: "2026 Season",
+      intro: "2027 Season",
       cta: "Read the Studio Rules",
     },
     faq: {
@@ -365,22 +365,18 @@ export const pricingGroups = [
 export const regolamentoGroups = [
   {
     id: "calendario",
-    heading: { it: "Calendario Stagione 2026", en: "2026 Season Calendar" },
+    heading: { it: "Calendario Stagione 2027", en: "2027 Season Calendar" },
     items: {
       it: [
-        "<strong>21 settembre – 28 novembre</strong>: lezioni in presenza",
-        "<strong>29 novembre – 10 gennaio*</strong>: pausa (assenza insegnante) – disponibile l'abbonamento online per chi desidera continuare la pratica a distanza",
-        "<strong>11 gennaio – giugno</strong>: ripresa lezioni in presenza",
+        "<strong>1° Bimestre:</strong> lun 11 gennaio – mer 10 marzo",
+        "<strong>2° Bimestre:</strong> gio 11 marzo – lun 10 maggio",
+        "<strong>Mensile:</strong> mar 11 maggio – ven 11 giugno",
       ],
       en: [
-        "<strong>September 21 – November 28</strong>: in-person classes",
-        "<strong>November 29 – January 10*</strong>: break (teacher absence) – the online subscription is available for those who want to continue practicing remotely",
-        "<strong>January 11 – June</strong>: in-person classes resume",
+        "<strong>1st two-month period:</strong> Mon January 11 – Wed March 10",
+        "<strong>2nd two-month period:</strong> Thu March 11 – Mon May 10",
+        "<strong>Monthly:</strong> Tue May 11 – Fri June 11",
       ],
-    },
-    note: {
-      it: "*Il calendario delle lezioni online durante il periodo di assenza sarà aggiornato e comunicato a tempo debito.",
-      en: "*The online class schedule during the break will be updated and communicated in due time.",
     },
   },
   {
@@ -389,16 +385,12 @@ export const regolamentoGroups = [
     items: {
       it: [
         "Ogni abbonamento inizia dalla data di acquisto e termina lo stesso giorno del mese/bimestre/semestre successivo, in base alla tipologia scelta.",
-        "<strong>Eccezione:</strong> gli abbonamenti acquistati nel periodo 21 settembre – 28 novembre terminano comunque il 28 novembre, indipendentemente dalla durata scelta (mensile/bimestrale/semestrale), in coincidenza con la fine delle lezioni in presenza.",
-        "<strong>Per chi si abbona dopo il 21 settembre, l'abbonamento sarà ricalcolato in base alle lezioni rimanenti fino al 28 novembre e all'abbonamento scelto.</strong>",
-        "Durante il periodo di assenza resta attivo l'<strong>abbonamento online*</strong>, per chi desidera proseguire la pratica a distanza.",
+        "<strong>Per chi si abbona dopo la data di inizio dell'abbonamento, l'abbonamento sarà ricalcolato in base alle lezioni rimanenti fino alla fine del periodo e all'abbonamento scelto.</strong>",
         "Tutti gli utenti hanno accesso all'applicazione <strong>Bookyway</strong> tramite anagrafica personale, creata dopo aver effettuato l'iscrizione tramite il modulo Google Form; riceverai un link via email per effettuare l'accesso.",
       ],
       en: [
         "Every subscription starts on the purchase date and ends on the same day of the following month/two-month period/semester, depending on the type chosen.",
-        "<strong>Exception:</strong> subscriptions purchased between September 21 – November 28 end on November 28 regardless of the chosen duration (monthly/bimonthly/semester), coinciding with the end of in-person classes.",
-        "<strong>For those who subscribe after September 21, the subscription will be recalculated based on the classes remaining until November 28 and the subscription chosen.</strong>",
-        "During the break, the <strong>online subscription*</strong> remains active for those who wish to continue practicing remotely.",
+        "<strong>For those who subscribe after the subscription's start date, the subscription will be recalculated based on the classes remaining until the end of the period and the subscription chosen.</strong>",
         "All users get access to the <strong>Bookyway</strong> app through a personal account, created after signing up via the Google Form; you'll receive a link by email to log in.",
       ],
     },
