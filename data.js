@@ -302,11 +302,11 @@ export const pricingGroups = [
     ],
   },
   {
-    id: "autumn",
-    title: { it: "Abbonamenti Ciclo Autunnale", en: "Autumn Cycle Subscriptions" },
+    id: "season-2027",
+    title: { it: "Abbonamento Stagione 2027 – Gennaio – Giugno", en: "2027 Season Subscription – January – June" },
     note: {
-      it: "Validità: dal 21 settembre al 28 novembre 2026.",
-      en: "Valid: from September 21 to November 28, 2026.",
+      it: "Validità: da gennaio a giugno 2027.",
+      en: "Valid: from January to June 2027.",
     },
     plans: [
       {
