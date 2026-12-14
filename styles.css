@@ -112,7 +112,8 @@ a {
   border-radius: 28px;
   padding: 60px 40px 44px;
   text-align: center;
-  overflow: hidden;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
   transform: translateY(18px) scale(0.97);
   transition: transform 0.35s ease;
@@ -182,6 +183,46 @@ a {
   line-height: 1.6;
   max-width: 340px;
   margin: 0 auto 28px;
+}
+
+.popup-schedule {
+  text-align: left;
+  max-width: 340px;
+  margin: 0 auto 28px;
+}
+
+.popup-day + .popup-day {
+  margin-top: 14px;
+}
+
+.popup-day-date {
+  font-family: "Unbounded", sans-serif;
+  font-size: 0.85rem;
+  color: var(--color-accent-dark);
+  margin: 0 0 4px;
+}
+
+.popup-day ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.popup-day li {
+  font-size: 0.95rem;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.popup-time {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+@media (max-width: 480px) {
+  .popup {
+    padding: 52px 24px 32px;
+  }
 }
 
 .popup-cta {

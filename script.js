@@ -1,5 +1,5 @@
-import { translations, pricingGroups, regolamentoGroups, faqGroups } from "./data.js?v=20261214h";
-import { getNested, renderAllPricingHTML, renderAllRegolamentoHTML, renderAllFaqHTML } from "./render.js?v=20261214h";
+import { translations, pricingGroups, regolamentoGroups, faqGroups } from "./data.js?v=20261215a";
+import { getNested, renderAllPricingHTML, renderAllRegolamentoHTML, renderAllFaqHTML } from "./render.js?v=20261215a";
 
 const STORAGE_KEY = "jay-lang";
 
@@ -146,8 +146,8 @@ function initMobileNav() {
   });
 }
 
-const POPUP_STORAGE_KEY = "jay-popup-dismissed";
-const POPUP_LAST_DAY = new Date("2026-09-19T00:00:00");
+const POPUP_STORAGE_KEY = "jay-popup-openday-2027-dismissed";
+const POPUP_LAST_DAY = new Date("2027-01-10T00:00:00");
 
 function initPopup() {
   const overlay = document.getElementById("popup-overlay");
