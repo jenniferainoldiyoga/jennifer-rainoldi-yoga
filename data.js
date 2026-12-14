@@ -382,12 +382,12 @@ export const regolamentoGroups = [
     heading: { it: "Abbonamenti", en: "Subscriptions" },
     items: {
       it: [
-        "Ogni abbonamento inizia dalla data di acquisto e termina lo stesso giorno del mese/bimestre/semestre successivo, in base alla tipologia scelta.",
+        "Ogni abbonamento inizia dalla data di acquisto e termina lo stesso giorno del mese/bimestre successivo (dopo 5 mesi per il Percorso di Trasformazione), in base alla tipologia scelta.",
         "<strong>Per chi si abbona dopo la data di inizio dell'abbonamento, l'abbonamento sarà ricalcolato in base alle lezioni rimanenti fino alla fine del periodo e all'abbonamento scelto.</strong>",
         "Tutti gli utenti hanno accesso all'applicazione <strong>Bookyway</strong> tramite anagrafica personale, creata dopo aver effettuato l'iscrizione tramite il modulo Google Form; riceverai un link via email per effettuare l'accesso.",
       ],
       en: [
-        "Every subscription starts on the purchase date and ends on the same day of the following month/two-month period/semester, depending on the type chosen.",
+        "Every subscription starts on the purchase date and ends on the same day of the following month/two-month period (after 5 months for the Transformation Path), depending on the type chosen.",
         "<strong>For those who subscribe after the subscription's start date, the subscription will be recalculated based on the classes remaining until the end of the period and the subscription chosen.</strong>",
         "All users get access to the <strong>Bookyway</strong> app through a personal account, created after signing up via the Google Form; you'll receive a link by email to log in.",
       ],
@@ -450,11 +450,11 @@ export const regolamentoGroups = [
     heading: { it: "Blocco Abbonamento / Chiusure Studio", en: "Subscription Freeze / Studio Closures" },
     items: {
       it: [
-        "L'abbonamento può essere bloccato per <strong>1 settimana l'anno</strong> (mensile / bimestrale / semestrale).",
+        "L'abbonamento può essere bloccato per <strong>1 settimana l'anno</strong> (mensile / bimestrale / Percorso di Trasformazione).",
         "Durante le chiusure dello studio, tutti i tipi di piani esistenti vengono bloccati.",
       ],
       en: [
-        "A subscription can be frozen for <strong>1 week per year</strong> (monthly / bimonthly / semester).",
+        "A subscription can be frozen for <strong>1 week per year</strong> (monthly / bimonthly / Transformation Path).",
         "During studio closures, all existing subscription types are frozen.",
       ],
     },
@@ -486,8 +486,8 @@ export const faqGroups = [
           en: "When do classes start?",
         },
         a: {
-          it: "Le lezioni in presenza vanno dal 21 settembre al 28 novembre, e riprendono dall'11 gennaio fino a giugno. Dal 29 novembre al 10 gennaio è il mio periodo di pausa: la pratica continua online.",
-          en: "In-person classes run from September 21 to November 28, and resume from January 11 through June. From November 29 to January 10 is my break: practice continues online.",
+          it: "La stagione 2027 inizia l'11 gennaio e prosegue fino all'11 giugno: 1° Bimestre 11 gennaio – 10 marzo, 2° Bimestre 11 marzo – 10 maggio, Mensile 11 maggio – 11 giugno.",
+          en: "The 2027 season runs from January 11 to June 11: 1st two-month period January 11 – March 10, 2nd two-month period March 11 – May 10, Monthly May 11 – June 11.",
         },
       },
     ],
@@ -544,12 +544,12 @@ export const faqGroups = [
     items: [
       {
         q: {
-          it: "Se decido di iniziare dopo il 21 settembre, come funziona il mio abbonamento?",
-          en: "If I decide to start after September 21, how does my subscription work?",
+          it: "Se decido di iniziare dopo la data di inizio dell'abbonamento, come funziona?",
+          en: "If I decide to start after the subscription's start date, how does it work?",
         },
         a: {
-          it: "Il prezzo viene calcolato sulle lezioni ancora disponibili fino al 28 novembre, in base alla formula scelta (1 lezione, 2 lezioni a settimana o illimitato).",
-          en: "The price is calculated on the classes still available until November 28, based on the plan chosen (1 class, 2 classes a week, or unlimited).",
+          it: "Il prezzo viene calcolato sulle lezioni ancora disponibili fino alla fine del periodo, in base alla formula scelta (1 lezione, 2 lezioni a settimana o illimitato).",
+          en: "The price is calculated on the classes still available until the end of the period, based on the plan chosen (1 class, 2 classes a week, or unlimited).",
         },
       },
       {
@@ -560,16 +560,6 @@ export const faqGroups = [
         a: {
           it: "I crediti non utilizzati non si accumulano né si recuperano: gestisci il tuo abbonamento con calma durante la stagione.",
           en: "Unused credits don't carry over or get refunded: manage your subscription at your own pace during the season.",
-        },
-      },
-      {
-        q: {
-          it: "Il periodo della tua pausa (29 novembre – 10 gennaio) rientra nella durata del mio abbonamento semestrale?",
-          en: "Does your break (November 29 – January 10) count toward my semester subscription?",
-        },
-        a: {
-          it: "Sì. Durante la mia pausa puoi continuare le pratiche online, incluse nel tuo semestrale. In alternativa, se preferisci non praticare online, l'abbonamento viene semplicemente posticipato di questo periodo.",
-          en: "Yes. During my break you can continue practicing online, included in your semester subscription. Alternatively, if you'd rather not practice online, your subscription is simply postponed by this period.",
         },
       },
       {
@@ -624,8 +614,8 @@ export const faqGroups = [
           en: "Can I freeze my subscription if I need to?",
         },
         a: {
-          it: "Sì, hai a disposizione una settimana all'anno per fermarti (valida per mensile, bimestrale e semestrale).",
-          en: "Yes, you have one week per year available to pause (valid for monthly, bimonthly, and semester subscriptions).",
+          it: "Sì, hai a disposizione una settimana all'anno per fermarti (valida per mensile, bimestrale e Percorso di Trasformazione).",
+          en: "Yes, you have one week per year available to pause (valid for monthly and bimonthly subscriptions and the Transformation Path).",
         },
       },
       {
