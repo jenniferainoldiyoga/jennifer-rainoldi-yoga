@@ -921,6 +921,14 @@ details.faq summary:hover {
   line-height: 1.6;
 }
 
+.calendar-note {
+  max-width: 560px;
+  margin: 32px auto 0;
+  padding: 0 24px;
+  font-style: italic;
+  color: var(--color-muted);
+}
+
 .calendar-openday .popup-time {
   font-weight: 600;
   margin-right: 4px;
