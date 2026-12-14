@@ -202,6 +202,22 @@ test("renderRegolamentoGroupHTML omits the note entirely when not present", () =
   assert.doesNotMatch(html, /regolamento-note/);
 });
 
+test("renderRegolamentoGroupHTML renders optional intro, ordered list, and closing paragraphs", () => {
+  const group = {
+    id: "sample",
+    heading: { it: "T", en: "H" },
+    intro: { it: "introduzione", en: "intro text" },
+    ordered: true,
+    items: { it: ["a"], en: ["first"] },
+    after: { it: ["dopo"], en: ["after one", "after two"] },
+  };
+  const html = renderRegolamentoGroupHTML(group, "en");
+  assert.match(html, /<p class="regolamento-text">intro text<\/p>/);
+  assert.match(html, /<ol class="regolamento-list"><li>first<\/li><\/ol>/);
+  assert.match(html, /after one<\/p><p class="regolamento-text">after two/);
+  assert.doesNotMatch(html, /<ul/);
+});
+
 test("renderAllRegolamentoHTML renders every group from the real regolamento data", () => {
   const html = renderAllRegolamentoHTML(regolamentoGroups, "it");
   for (const group of regolamentoGroups) {

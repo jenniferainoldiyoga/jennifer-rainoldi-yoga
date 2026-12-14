@@ -731,6 +731,11 @@ section h2 {
   margin-bottom: 10px;
 }
 
+.regolamento-text {
+  margin: 1em 0 0;
+  color: var(--color-text);
+}
+
 .regolamento-note {
   font-style: italic;
   font-size: 0.85rem;

@@ -40,7 +40,6 @@ export const translations = {
       signupNote: "Per iscriverti, compila il modulo:",
       signupCta: "Iscriviti Ora",
       perksHeading: "I Tuoi Vantaggi",
-      perksIntro: "Tutti gli abbonamenti includono:",
       perks: [
         "Lezione online gratuita del lunedì mattina (escluso pacchetto flessibile e percorso introduzione)",
         "Libertà di scegliere liberamente i tuoi ingressi",
@@ -141,7 +140,6 @@ export const translations = {
       signupNote: "To sign up, fill out the form:",
       signupCta: "Sign Up Now",
       perksHeading: "Your Perks",
-      perksIntro: "All subscriptions include:",
       perks: [
         "Free online class every Monday morning (excludes the flexible package and the introduction path)",
         "Freedom to choose your classes as you like",
@@ -392,10 +390,6 @@ export const regolamentoGroups = [
         "All users get access to the <strong>Bookyway</strong> app through a personal account, created after signing up via the Google Form; you'll receive a link by email to log in.",
       ],
     },
-    note: {
-      it: "Per l'elenco completo degli abbonamenti disponibili e le relative tariffe, consulta il sito.",
-      en: "For the full list of available subscriptions and their rates, see the site.",
-    },
   },
   {
     id: "prenotazioni",
@@ -416,20 +410,31 @@ export const regolamentoGroups = [
   {
     id: "recuperi",
     heading: { it: "Recuperi", en: "Makeup Classes" },
+    intro: {
+      it: "Ogni abbonamento ti dà tre modi per recuperare le lezioni perse:",
+      en: "Every subscription gives you three ways to make up for missed classes:",
+    },
+    ordered: true,
     items: {
       it: [
-        "<strong>Ogni abbonamento bimestrale comprende all'incirca una settimana in più in omaggio per eventuali recuperi</strong>, da utilizzare entro la scadenza dell'abbonamento.",
-        "Tutti gli abbonamenti danno la possibilità di scegliere liberamente gli ingressi settimanali.",
-        "È responsabilità di ogni partecipante gestire in modo ottimale il proprio abbonamento.",
-        "La lezione del lunedì online è aperta a tutti ed è <strong>gratuita</strong> (non scala crediti), diventando una modalità di recupero (da prenotare comunque con l'app).",
-        "Se le classi dovessero essere annullate dall'insegnante, saranno recuperate.",
+        "<strong>Una settimana in omaggio.</strong> Ogni bimestrale dura una settimana in più rispetto alle lezioni che paghi: è il tuo margine per assenze, impegni o malattie.",
+        "<strong>Ingressi flessibili.</strong> Puoi scegliere liberamente giorno e orario ogni settimana. Se salti una lezione, puoi spostarla in un altro giorno della stessa settimana.",
+        "<strong>Lezione online del lunedì, gratuita.</strong> È aperta a tutti, non scala crediti e vale come recupero in più. Va prenotata comunque tramite app.",
       ],
       en: [
-        "<strong>Every two-month subscription includes roughly one extra week free for any makeup classes</strong>, to be used before the subscription expires.",
-        "All subscriptions let you freely choose your weekly classes.",
-        "It is each participant's responsibility to manage their own subscription optimally.",
-        "The Monday online class is open to everyone and is <strong>free</strong> (it doesn't use up credits), becoming a gentle way to make up for a missed class (still to be booked via the app).",
-        "If a class is cancelled by the teacher, it will be made up.",
+        "<strong>One extra week free.</strong> Every two-month subscription lasts one week longer than the classes you pay for: it's your margin for absences, commitments, or illness.",
+        "<strong>Flexible entries.</strong> You can freely choose the day and time each week. If you miss a class, you can move it to another day in the same week.",
+        "<strong>Free Monday online class.</strong> It's open to everyone, doesn't use credits, and counts as an extra makeup class. It still needs to be booked through the app.",
+      ],
+    },
+    after: {
+      it: [
+        "Per questo motivo le lezioni non utilizzate entro la scadenza dell'abbonamento non vengono rimborsate, prorogate né trasferite all'abbonamento successivo. Ognuno è responsabile di organizzare i propri ingressi per sfruttare al meglio l'abbonamento.",
+        "<strong>Lezioni annullate dall'insegnante:</strong> vengono sempre recuperate.",
+      ],
+      en: [
+        "For this reason, classes not used before the subscription expires are not refunded, extended, or carried over to the next subscription. Everyone is responsible for planning their own classes to make the most of their subscription.",
+        "<strong>Classes cancelled by the teacher:</strong> are always made up.",
       ],
     },
   },

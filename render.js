@@ -55,12 +55,21 @@ export function renderAllPricingHTML(groups, lang) {
 export function renderRegolamentoGroupHTML(group, lang) {
   const heading = group.heading[lang];
   const items = group.items[lang].map((item) => `<li>${item}</li>`).join("");
+  const listTag = group.ordered ? "ol" : "ul";
+  const intro = group.intro
+    ? `<p class="regolamento-text">${group.intro[lang]}</p>`
+    : "";
+  const after = group.after
+    ? group.after[lang].map((text) => `<p class="regolamento-text">${text}</p>`).join("")
+    : "";
   const note = group.note
     ? `<p class="regolamento-note">${group.note[lang]}</p>`
     : "";
   return `<div class="regolamento-group">
     <h3 class="regolamento-group-title">${heading}</h3>
-    <ul class="regolamento-list">${items}</ul>
+    ${intro}
+    <${listTag} class="regolamento-list">${items}</${listTag}>
+    ${after}
     ${note}
   </div>`;
 }
