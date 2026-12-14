@@ -305,8 +305,8 @@ export const pricingGroups = [
     id: "season-2027",
     title: { it: "Abbonamento Stagione 2027 – Gennaio – Giugno", en: "2027 Season Subscription – January – June" },
     note: {
-      it: "Validità: da gennaio a giugno 2027.",
-      en: "Valid: from January to June 2027.",
+      it: "<strong>1° Bimestre:</strong> lun 11 gennaio – mer 10 marzo<br><strong>2° Bimestre:</strong> gio 11 marzo – lun 10 maggio<br><strong>Mensile:</strong> mar 11 maggio – ven 11 giugno",
+      en: "<strong>1st two-month period:</strong> Mon January 11 – Wed March 10<br><strong>2nd two-month period:</strong> Thu March 11 – Mon May 10<br><strong>Monthly:</strong> Tue May 11 – Fri June 11",
     },
     plans: [
       {
