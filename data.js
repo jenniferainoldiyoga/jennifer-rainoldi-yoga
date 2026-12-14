@@ -49,7 +49,7 @@ export const translations = {
     },
     calendar: {
       heading: "Calendario Lezioni",
-      wip: "Work in progress: il calendario definitivo sarà pubblicato entro fine anno.",
+      openDayTitle: "Open Day Gratuiti — dal 7 al 9 Gennaio",
     },
     regolamento: {
       heading: "Regolamento",
@@ -148,7 +148,7 @@ export const translations = {
     },
     calendar: {
       heading: "Class Schedule",
-      wip: "Work in progress: the final schedule will be published by the end of the year.",
+      openDayTitle: "Free Open Days — January 7 – 9",
     },
     regolamento: {
       heading: "Studio Rules",

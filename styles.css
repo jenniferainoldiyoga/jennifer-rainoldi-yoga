@@ -886,12 +886,44 @@ details.faq summary:hover {
   margin-top: 32px;
 }
 
-.calendar-wip {
-  max-width: 560px;
+.calendar-openday-title {
+  font-family: "Unbounded", sans-serif;
+  color: var(--color-accent-dark);
   margin: 24px auto 0;
   padding: 0 24px;
-  font-style: italic;
-  color: var(--color-muted);
+}
+
+.calendar-openday {
+  text-align: left;
+  max-width: 380px;
+  margin: 24px auto 0;
+  padding: 0 24px;
+}
+
+.calendar-openday .popup-day + .popup-day {
+  margin-top: 16px;
+}
+
+.calendar-openday .popup-day-date {
+  font-family: "Unbounded", sans-serif;
+  font-size: 0.9rem;
+  color: var(--color-accent-dark);
+  margin: 0 0 4px;
+}
+
+.calendar-openday ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.calendar-openday li {
+  line-height: 1.6;
+}
+
+.calendar-openday .popup-time {
+  font-weight: 600;
+  margin-right: 4px;
 }
 
 .calendar h2 {
