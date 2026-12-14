@@ -206,7 +206,7 @@ export const translations = {
 export const pricingGroups = [
   {
     id: "semester",
-    title: { it: "Abbonamento Semestrale", en: "Semester Subscription" },
+    title: { it: "Percorso di Trasformazione", en: "Transformation Path" },
     plans: [
       {
         id: "semester",
