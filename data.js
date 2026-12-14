@@ -39,7 +39,7 @@ export const translations = {
       intro: "Trova il percorso più adatto a te.",
       signupNote: "Per iscriverti, compila il modulo:",
       signupCta: "Iscriviti Ora",
-      perksHeading: "I TUOI VANTAGGI",
+      perksHeading: "I Tuoi Vantaggi",
       perks: [
         "Lezione online gratuita del lunedì mattina (escluso pacchetto flessibile e percorso introduzione)",
         "Libertà di scegliere liberamente i tuoi ingressi",
@@ -139,7 +139,7 @@ export const translations = {
       intro: "Find the path that fits you best.",
       signupNote: "To sign up, fill out the form:",
       signupCta: "Sign Up Now",
-      perksHeading: "YOUR PERKS",
+      perksHeading: "Your Perks",
       perks: [
         "Free online class every Monday morning (excludes the flexible package and the introduction path)",
         "Freedom to choose your classes as you like",

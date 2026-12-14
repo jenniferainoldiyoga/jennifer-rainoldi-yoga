@@ -723,6 +723,10 @@ section h2 {
   text-align: center;
 }
 
+.pricing-perks li {
+  text-transform: uppercase;
+}
+
 .pricing-signup {
   text-align: center;
   margin-top: 32px;
