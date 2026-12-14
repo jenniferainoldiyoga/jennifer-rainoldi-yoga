@@ -42,10 +42,10 @@ export const translations = {
       perksHeading: "I Tuoi Vantaggi",
       perksIntro: "Tutti gli abbonamenti includono:",
       perks: [
-        "Lezione online gratuita del lunedì mattina (esclusi pacchetti flessibili e percorso introduzione)",
+        "Lezione online gratuita del lunedì mattina (escluso pacchetto flessibile e percorso introduzione)",
         "Libertà di scegliere liberamente i tuoi ingressi",
         "Chi sceglie il Percorso di Trasformazione riceve il <strong>10% di sconto sui workshop</strong>",
-        "<strong>Ogni abbonamento bimestrale comprende all'incirca una settimana in più in omaggio per eventuali recuperi</strong>, da utilizzare entro la scadenza dell'abbonamento.",
+        "<strong>Ogni pacchetto comprende una settimana in più in omaggio, da usare per recuperare un'assenza.</strong>",
       ],
     },
     calendar: {
@@ -143,10 +143,10 @@ export const translations = {
       perksHeading: "Your Perks",
       perksIntro: "All subscriptions include:",
       perks: [
-        "Free online class every Monday morning (excludes flexible packages and the introduction path)",
+        "Free online class every Monday morning (excludes the flexible package and the introduction path)",
         "Freedom to choose your classes as you like",
         "Choosing the Transformation Path gets you <strong>10% off workshops</strong>",
-        "<strong>Every two-month subscription includes roughly one extra week free for any makeup classes</strong>, to be used before the subscription expires.",
+        "<strong>Every package includes one extra week free, to make up for a missed class.</strong>",
       ],
     },
     calendar: {
@@ -366,14 +366,14 @@ export const regolamentoGroups = [
     heading: { it: "Calendario Stagione 2027", en: "2027 Season Calendar" },
     items: {
       it: [
-        "<strong>1° Bimestre:</strong> lun 11 gennaio – mer 10 marzo",
-        "<strong>2° Bimestre:</strong> gio 11 marzo – lun 10 maggio",
-        "<strong>Mensile:</strong> mar 11 maggio – ven 11 giugno",
+        "<strong>1° Bimestre:</strong> 11 gennaio – 10 marzo",
+        "<strong>2° Bimestre:</strong> 11 marzo – 10 maggio",
+        "<strong>Mensile:</strong> 11 maggio – 11 giugno",
       ],
       en: [
-        "<strong>1st two-month period:</strong> Mon January 11 – Wed March 10",
-        "<strong>2nd two-month period:</strong> Thu March 11 – Mon May 10",
-        "<strong>Monthly:</strong> Tue May 11 – Fri June 11",
+        "<strong>1st two-month period:</strong> January 11 – March 10",
+        "<strong>2nd two-month period:</strong> March 11 – May 10",
+        "<strong>Monthly:</strong> May 11 – June 11",
       ],
     },
   },
