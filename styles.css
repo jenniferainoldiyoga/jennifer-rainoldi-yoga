@@ -886,6 +886,14 @@ details.faq summary:hover {
   margin-top: 32px;
 }
 
+.calendar-wip {
+  max-width: 560px;
+  margin: 24px auto 0;
+  padding: 0 24px;
+  font-style: italic;
+  color: var(--color-muted);
+}
+
 .calendar h2 {
   padding: 56px 24px 0;
 }

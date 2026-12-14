@@ -49,8 +49,7 @@ export const translations = {
     },
     calendar: {
       heading: "Calendario Lezioni",
-      imageAlt: "Orario settimanale delle lezioni di yoga",
-      download: "Scarica il Calendario",
+      wip: "Work in progress: il calendario definitivo sarà pubblicato entro fine anno.",
     },
     regolamento: {
       heading: "Regolamento",
@@ -149,8 +148,7 @@ export const translations = {
     },
     calendar: {
       heading: "Class Schedule",
-      imageAlt: "Weekly yoga class schedule",
-      download: "Download the Schedule",
+      wip: "Work in progress: the final schedule will be published by the end of the year.",
     },
     regolamento: {
       heading: "Studio Rules",
