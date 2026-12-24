@@ -49,10 +49,8 @@ export const translations = {
     },
     calendar: {
       heading: "Calendario Lezioni",
-      openDayTitle: "Open Day Gratuiti",
       schedule: '<div class="popup-day"><p class="popup-day-date">Giovedì 7 Gennaio</p><ul><li><span class="popup-time">18:00 – 19:15</span> Introduzione Ashtanga Vinyasa Yoga</li><li><span class="popup-time">19:45 – 20:55</span> Vinyasa Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">Venerdì 8 Gennaio</p><ul><li><span class="popup-time">09:30 – 10:40</span> Hatha Yoga Dolce</li></ul></div><div class="popup-day"><p class="popup-day-date">Sabato 9 Gennaio</p><ul><li><span class="popup-time">19:00 – 20:10</span> Yin / Restorative Yoga</li></ul></div>',
       weekly: {
-        title: "Orario Settimanale",
         monday: "LUNEDÌ",
         tuesday: "MARTEDÌ",
         wednesday: "MERCOLEDÌ",
@@ -178,10 +176,8 @@ export const translations = {
     },
     calendar: {
       heading: "Class Schedule",
-      openDayTitle: "Free Open Days",
       schedule: '<div class="popup-day"><p class="popup-day-date">Thursday, January 7</p><ul><li><span class="popup-time">18:00 – 19:15</span> Introduction to Ashtanga Vinyasa Yoga</li><li><span class="popup-time">19:45 – 20:55</span> Vinyasa Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">Friday, January 8</p><ul><li><span class="popup-time">09:30 – 10:40</span> Gentle Hatha Yoga</li></ul></div><div class="popup-day"><p class="popup-day-date">Saturday, January 9</p><ul><li><span class="popup-time">19:00 – 20:10</span> Yin / Restorative Yoga</li></ul></div>',
       weekly: {
-        title: "Weekly Schedule",
         monday: "MONDAY",
         tuesday: "TUESDAY",
         wednesday: "WEDNESDAY",

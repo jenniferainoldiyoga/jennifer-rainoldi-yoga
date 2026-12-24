@@ -27,7 +27,7 @@ The HTML/CSS/DOM-wiring is verified manually in a browser.
    scroll down to the story/philosophy anchors (`#storia`, `#approccio`).
 2. **About** (`#about`) — bio ("La Mia Storia") and philosophy ("La Mia
    Filosofia"), each with its own scroll anchor for the hero buttons.
-3. **Calendar** (`#calendar`) — Open Day dates and the weekly schedule
+3. **Calendar** (`#calendar`) — weekly schedule
    (texts in `data.js` under `calendar.weekly`, class times in
    `index.html`), with a button to download `assets/orario_yoga.pdf`.
    When the schedule changes, update the PDF too.
