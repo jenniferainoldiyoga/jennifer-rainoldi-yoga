@@ -22,6 +22,15 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Archivo";
+  src: url("assets/fonts/Archivo-Variable-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --color-bg: #efe8e3;
   --color-bg-alt: #e8dcc8;
@@ -921,17 +930,179 @@ details.faq summary:hover {
   line-height: 1.6;
 }
 
-.calendar-note {
-  max-width: 560px;
-  margin: 32px auto 0;
-  padding: 0 24px;
-  font-style: italic;
-  color: var(--color-muted);
-}
-
 .calendar-openday .popup-time {
   font-weight: 600;
   margin-right: 4px;
+}
+
+/* Weekly schedule: day-by-day list on phones, grid on wide screens */
+.orario {
+  --orario-line: #e5bf90;
+  container-type: inline-size;
+  max-width: 1500px;
+  margin: 56px auto 0;
+  padding: 0 24px;
+  color: #000;
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.orario p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.orario strong {
+  font-weight: 700;
+}
+
+.orario-titolo {
+  margin: 0 0 32px;
+}
+
+.orario-griglia {
+  text-align: left;
+}
+
+.orario-giorno {
+  padding: 24px 0 28px;
+  border-top: 3px solid var(--orario-line);
+}
+
+.orario h4,
+.orario-ora,
+.orario-fascia {
+  font-family: "Archivo", Arial, sans-serif;
+  font-stretch: 125%;
+}
+
+.orario h4 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.orario-lezione {
+  margin-top: 20px;
+}
+
+.orario-ora {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.orario h5 {
+  margin: 6px 0 0;
+  font-family: "Kreon", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  color: #000;
+}
+
+.orario-star {
+  color: var(--color-accent-dark);
+}
+
+.orario h5 + p,
+.orario-lezione p + p {
+  margin-top: 6px;
+}
+
+.orario-fascia,
+.orario-riga {
+  display: none;
+}
+
+.orario .orario-nota {
+  padding-top: 22px;
+  border-top: 3px solid var(--orario-line);
+  font-weight: 400;
+  text-align: left;
+  color: var(--color-accent-dark);
+}
+
+@container (min-width: 1080px) {
+  .orario-griglia {
+    display: grid;
+    grid-template-columns: clamp(84px, 7cqw, 124px) repeat(5, minmax(0, 1fr));
+    grid-template-rows: repeat(4, auto);
+  }
+
+  .orario-giorno {
+    display: contents;
+  }
+
+  .orario-giorno::before {
+    content: "";
+    grid-column: var(--col);
+    grid-row: 1 / 5;
+    border-left: 3px solid var(--orario-line);
+  }
+
+  .orario h4 {
+    grid-column: var(--col);
+    grid-row: 1;
+    font-size: clamp(17px, 1.65cqw, 27px);
+    padding: 0 0 22px clamp(14px, 1.35cqw, 22px);
+  }
+
+  .orario-lezione {
+    grid-column: var(--col);
+    margin: 0;
+    padding: 24px 8px 28px clamp(14px, 1.35cqw, 22px);
+  }
+
+  .orario-mattina {
+    grid-row: 2;
+  }
+
+  .orario-pranzo {
+    grid-row: 3;
+  }
+
+  .orario-sera {
+    grid-row: 4;
+  }
+
+  .orario-ora {
+    font-size: clamp(16px, 1.55cqw, 25px);
+  }
+
+  .orario h5 {
+    font-size: clamp(17px, 1.4cqw, 22px);
+  }
+
+  .orario-lezione p:not(.orario-ora) {
+    font-size: clamp(16px, 1.25cqw, 20px);
+  }
+
+  .orario-fascia {
+    display: block;
+    grid-column: 1;
+    padding-top: 28px;
+    font-size: clamp(11px, 0.9cqw, 14px);
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: left;
+    text-transform: uppercase;
+    color: var(--color-accent-dark);
+  }
+
+  .orario-riga {
+    display: block;
+    grid-column: 1 / -1;
+    align-self: start;
+    border-top: 2px solid var(--orario-line);
+  }
+
+  .orario .orario-nota {
+    border-top-width: 2px;
+  }
 }
 
 .calendar h2 {
