@@ -355,8 +355,8 @@ export const pricingGroups = [
     id: "season-2027",
     title: { it: "Abbonamenti Stagione 2027", en: "2027 Season Subscriptions" },
     note: {
-      it: "<strong>1° Bimestre:</strong> 11 gennaio – 10 marzo<br><strong>2° Bimestre:</strong> 11 marzo – 10 maggio<br><strong>Mensile:</strong> 11 maggio – 11 giugno",
-      en: "<strong>1st two-month period:</strong> January 11 – March 10<br><strong>2nd two-month period:</strong> March 11 – May 10<br><strong>Monthly:</strong> May 11 – June 11",
+      it: "<strong>1° Bimestre:</strong> 11 gennaio – 10 marzo<br><strong>2° Bimestre:</strong> 11 marzo – 10 maggio<br><a href=\"#group-season-2027-monthly\"><strong>Mensile:</strong> 11 maggio – 11 giugno*</a>",
+      en: "<strong>1st two-month period:</strong> January 11 – March 10<br><strong>2nd two-month period:</strong> March 11 – May 10<br><a href=\"#group-season-2027-monthly\"><strong>Monthly:</strong> May 11 – June 11*</a>",
     },
     plans: [
       {
@@ -414,8 +414,8 @@ export const pricingGroups = [
     id: "season-2027-monthly",
     title: { it: "Abbonamenti Stagione 2027 – Mensile", en: "2027 Season Subscriptions – Monthly" },
     note: {
-      it: "<strong>Speciale valido solo 11 maggio – 11 giugno</strong>",
-      en: "<strong>Special offer, valid only May 11 – June 11</strong>",
+      it: "<strong>* Speciale valido solo 11 maggio – 11 giugno</strong>",
+      en: "<strong>* Special offer, valid only May 11 – June 11</strong>",
     },
     plans: [
       {

@@ -586,6 +586,15 @@ section h2 {
 
 .pricing-group {
   margin: 40px 0;
+  scroll-margin-top: 120px;
+}
+
+.pricing-group-note a {
+  text-underline-offset: 3px;
+}
+
+.pricing-group-note a:hover {
+  color: var(--color-accent-dark);
 }
 
 .pricing-group-title {
