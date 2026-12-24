@@ -664,8 +664,8 @@ export const faqGroups = [
           en: "I'm not sure this style of yoga is for me: what do you suggest?",
         },
         a: {
-          it: "Nessuna fretta: puoi iniziare con il mensile di prova. E se hai dubbi, chiamami: troviamo insieme la soluzione più adatta a te.",
-          en: "No rush: you can start with the trial monthly plan. And if you're unsure, call me: we'll find the right solution for you together.",
+          it: "Nessuna fretta: puoi iniziare con il Percorso Introduzione allo Yoga. E se hai dubbi, chiamami: troviamo insieme la soluzione più adatta a te.",
+          en: "No rush: you can start with the Yoga Introduction Path. And if you're unsure, call me: we'll find the right solution for you together.",
         },
       },
     ],
