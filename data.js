@@ -414,15 +414,14 @@ export const pricingGroups = [
     id: "season-2027-monthly",
     title: { it: "Abbonamenti Stagione 2027 – Mensile", en: "2027 Season Subscriptions – Monthly" },
     note: {
-      it: "Dall'11 maggio all'11 giugno",
-      en: "From May 11 to June 11",
+      it: "<strong>Speciale valido solo 11 maggio – 11 giugno</strong>",
+      en: "<strong>Special offer, valid only May 11 – June 11</strong>",
     },
     plans: [
       {
         id: "easy-monthly",
         name: { it: "Easy", en: "Easy" },
         price: "60€",
-        unit: { it: "/ mese", en: "/ month" },
         details: {
           it: ["1 volta a settimana"],
           en: ["1x per week"],
@@ -432,7 +431,6 @@ export const pricingGroups = [
         id: "flex-monthly",
         name: { it: "Flex", en: "Flex" },
         price: "92€",
-        unit: { it: "/ mese", en: "/ month" },
         details: {
           it: ["2 volte a settimana"],
           en: ["2x per week"],
@@ -442,7 +440,6 @@ export const pricingGroups = [
         id: "strong-monthly",
         name: { it: "Strong", en: "Strong" },
         price: "117€",
-        unit: { it: "/ mese", en: "/ month" },
         details: {
           it: ["Ingressi illimitati"],
           en: ["Unlimited entries"],
