@@ -436,7 +436,7 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(rgba(30, 24, 16, 0.5), rgba(30, 24, 16, 0.5)), url("assets/hero-torsione.jpg");
+  background-image: linear-gradient(rgba(30, 24, 16, 0.5), rgba(30, 24, 16, 0.5)), url("assets/hero-torsione-hd.jpg");
   background-size: cover;
   background-position: center 45%;
   animation: heroZoom 22s ease-in-out infinite;
@@ -474,7 +474,7 @@ a {
   }
 
   .hero::before {
-    background-image: linear-gradient(rgba(30, 24, 16, 0.55), rgba(30, 24, 16, 0.3) 30%, rgba(30, 24, 16, 0) 45%), url("assets/hero-torsione.jpg");
+    background-image: linear-gradient(rgba(30, 24, 16, 0.55), rgba(30, 24, 16, 0.3) 30%, rgba(30, 24, 16, 0) 45%), url("assets/hero-torsione-hd.jpg");
     background-size: cover;
     background-position: center 88%;
     animation: none;
