@@ -463,10 +463,22 @@ a {
   z-index: 1;
 }
 
-/* Wide screens: frame the photo so the whole figure is visible */
+/* Wide screens: the hero grows to the photo's own proportions so the whole
+   photo (palms to feet) is visible; text sits over the palms at the top and
+   only that top part is shaded, the figure stays as in the original photo */
 @media (min-width: 900px) {
+  .hero {
+    aspect-ratio: 2 / 3;
+    min-height: 0;
+    align-items: flex-start;
+    padding: 12vw 0 0;
+  }
+
   .hero::before {
-    background-position: center 80%;
+    background-image: linear-gradient(rgba(30, 24, 16, 0.55), rgba(30, 24, 16, 0.35) 30%, rgba(30, 24, 16, 0) 48%), url("assets/hero-photo-2.jpg");
+    background-size: cover;
+    background-position: center top;
+    animation: none;
   }
 }
 
