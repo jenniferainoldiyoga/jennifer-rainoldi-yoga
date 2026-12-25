@@ -98,7 +98,9 @@ export const translations = {
     eventi: {
       heading: "Eventi",
       body: "Workshop, ritiri e pratiche speciali: qui troverai i prossimi appuntamenti.",
-      note: "Al momento non ci sono eventi in programma. Seguimi su Instagram per non perdere le prossime date!",
+      workshopTitle: "Ashtanga Yoga Workshop con Sachin Badoni",
+      workshopDate: "17–20 giugno 2027, Sondrio",
+      workshopCta: "Scopri il Workshop",
       cta: "Seguimi su Instagram",
     },
     gift: {
@@ -225,7 +227,9 @@ export const translations = {
     eventi: {
       heading: "Events",
       body: "Workshops, retreats and special practices: upcoming dates will be listed here.",
-      note: "There are no events scheduled at the moment. Follow me on Instagram so you don't miss the next dates!",
+      workshopTitle: "Ashtanga Yoga Workshop with Sachin Badoni",
+      workshopDate: "June 17–20, 2027, Sondrio",
+      workshopCta: "Discover the Workshop",
       cta: "Follow me on Instagram",
     },
     gift: {
