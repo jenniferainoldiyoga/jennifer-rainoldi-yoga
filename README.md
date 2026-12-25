@@ -61,7 +61,7 @@ The HTML/CSS/DOM-wiring is verified manually in a browser.
 - Page structure/sections: edit `index.html`.
 - Look and feel: edit `styles.css`.
 - Logo, hero photo, and schedule image: replace the files in `assets/`
-  (`logo-mark.png`, `wordmark.png`, `hero-photo-2.jpg`,
+  (`logo-mark.png`, `wordmark.png`, `hero-photo-3.jpg`,
   `weekly-schedule.png`) — keep the same filenames, or update the
   references in `index.html`/`styles.css` if you rename them.
 - Booking link: currently points to Bookyway
