@@ -463,49 +463,10 @@ a {
   z-index: 1;
 }
 
-/* Wide screens: the whole photo sits inside the background (sharp, on the right),
-   over a blurred copy that fills the rest; phones keep the photo as the background */
+/* Wide screens: frame the photo so the whole figure is visible */
 @media (min-width: 900px) {
-  .hero {
-    min-height: min(calc(100vh - 78px), 760px);
-    padding: 56px 0;
-    text-align: left;
-  }
-
   .hero::before {
-    inset: -40px;
-    filter: blur(22px);
-    background-position: center;
-    animation: none;
-  }
-
-  .hero::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    right: max(24px, calc((100% - 1120px) / 2));
-    aspect-ratio: 2 / 3;
-    background: url("assets/hero-photo-2.jpg") center / contain no-repeat;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
-    mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
-    z-index: 0;
-  }
-
-  .hero-inner {
-    width: 100%;
-  }
-
-  .hero-text {
-    max-width: 52%;
-  }
-
-  .hero .hero-inner h1 {
-    margin: 0 0 32px;
-  }
-
-  .hero .hero-ctas {
-    justify-content: flex-start;
+    background-position: center 80%;
   }
 }
 
