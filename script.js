@@ -1,5 +1,5 @@
-import { translations, pricingGroups, regolamentoGroups, faqGroups } from "./data.js?v=20261226c";
-import { getNested, renderAllPricingHTML, renderAllRegolamentoHTML, renderAllFaqHTML } from "./render.js?v=20261226c";
+import { translations, pricingGroups, regolamentoGroups, faqGroups } from "./data.js?v=20261226d";
+import { getNested, renderAllPricingHTML, renderAllRegolamentoHTML, renderAllFaqHTML } from "./render.js?v=20261226d";
 
 const STORAGE_KEY = "jay-lang";
 
