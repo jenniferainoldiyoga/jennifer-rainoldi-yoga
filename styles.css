@@ -463,7 +463,7 @@ a {
   z-index: 1;
 }
 
-/* Photo under a light white veil that stays still while the page scrolls
+/* Photo shown semi-transparent over the page colour; it stays still while the page scrolls
    over it (same effect as the workshop page). The hero clips a fixed layer,
    so the next section slides over the photo. */
 .hero {
@@ -476,9 +476,8 @@ a {
 .hero::before {
   position: fixed;
   inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.45) 40%, rgba(255, 255, 255, 0.1) 62%, rgba(255, 255, 255, 0) 75%),
-    url("assets/hero-torsione.jpg");
+  background-image: url("assets/hero-torsione.jpg");
+  opacity: 0.55;
   background-size: cover;
   background-position: 62% 85%;
   animation: none;
@@ -486,17 +485,17 @@ a {
 
 .hero .hero-inner h1 {
   color: var(--color-accent-dark);
-  text-shadow: 0 0 8px rgba(255, 255, 255, 0.45);
+  text-shadow: none;
 }
 
 .hero .hero-ctas .button--secondary {
   color: var(--color-accent-dark);
   border-color: var(--color-accent-dark);
-  background: rgba(255, 255, 255, 0.4);
+  background: transparent;
 }
 
 .hero .hero-ctas .button--secondary:hover {
-  background: rgba(255, 255, 255, 0.65);
+  background: rgba(107, 39, 10, 0.1);
 }
 
 @media (max-width: 480px) {
