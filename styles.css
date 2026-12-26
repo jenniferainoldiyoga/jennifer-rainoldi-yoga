@@ -624,17 +624,19 @@ section {
   scroll-margin-top: 90px;
 }
 
-/* "La Mia Storia": the arch photo, semi-transparent, stays still while the
+/* "La Mia Storia" and "Il Mio Approccio": the arch photo, semi-transparent, stays still while the
    text scrolls over it (same effect as the hero). Clipped only top and
    bottom so the photo spans the full window width. */
-#storia {
+#storia,
+#approccio {
   position: relative;
   isolation: isolate;
   clip-path: inset(0 -100vw);
   padding: 56px 0 64px;
 }
 
-#storia::before {
+#storia::before,
+#approccio::before {
   content: "";
   position: fixed;
   inset: 0;
@@ -643,7 +645,9 @@ section {
   opacity: 0.35;
 }
 
-#storia p {
+#storia p,
+#approccio p,
+#approccio li {
   color: var(--color-text);
 }
 
