@@ -645,6 +645,20 @@ section {
   opacity: 0.35;
 }
 
+/* Desktop: the section fills the screen so more of the photo shows, framed
+   to include the arch above her with the body lower in the frame */
+@media (min-width: 900px) {
+  #storia,
+  #approccio {
+    min-height: calc(100vh - 78px);
+  }
+
+  #storia::before,
+  #approccio::before {
+    background-position: center 52%;
+  }
+}
+
 #storia p,
 #approccio p,
 #approccio li {
