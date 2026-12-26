@@ -95,9 +95,7 @@ export const translations = {
     },
     eventi: {
       heading: "Eventi",
-      workshopTitle: "Ashtanga Yoga Workshop con Sachin Badoni",
-      workshopDate: "17–20 giugno 2027, Sondrio",
-      workshopCta: "Scopri il Workshop",
+      note: "Al momento non ci sono eventi in programma.",
     },
     gift: {
       heading: "🎁 MINI Pratica Serale",
@@ -220,9 +218,7 @@ export const translations = {
     },
     eventi: {
       heading: "Events",
-      workshopTitle: "Ashtanga Yoga Workshop with Sachin Badoni",
-      workshopDate: "June 17–20, 2027, Sondrio",
-      workshopCta: "Discover the Workshop",
+      note: "There are no events scheduled at the moment.",
     },
     gift: {
       heading: "🎁 MINI Evening Practice",
