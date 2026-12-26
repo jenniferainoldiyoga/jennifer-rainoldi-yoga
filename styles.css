@@ -485,18 +485,18 @@ a {
 }
 
 .hero .hero-inner h1 {
-  color: #faf5ee;
+  color: var(--color-bg);
   text-shadow: 0 1px 10px rgba(30, 20, 10, 0.45);
 }
 
 .hero .hero-ctas .button--secondary {
-  color: #faf5ee;
-  border-color: #faf5ee;
+  color: var(--color-bg);
+  border-color: var(--color-bg);
   background: transparent;
 }
 
 .hero .hero-ctas .button--secondary:hover {
-  background: rgba(250, 245, 238, 0.15);
+  background: rgba(239, 232, 227, 0.15);
 }
 
 @media (max-width: 480px) {
