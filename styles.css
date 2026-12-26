@@ -463,21 +463,84 @@ a {
   z-index: 1;
 }
 
-/* Wide screens: a square hero, framed so the whole figure is visible; text sits over the palms at the top and
-   only that top part is shaded, the figure stays as in the original photo */
+/* Photo under a light white veil that stays still while the page scrolls
+   over it (same effect as the workshop page). The hero clips a fixed layer,
+   so the next section slides over the photo. */
+.hero {
+  clip-path: inset(0);
+  align-items: flex-start;
+  min-height: calc(100vh - 78px);
+  padding: 40px 0 0;
+}
+
+.hero::before {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.45) 40%, rgba(255, 255, 255, 0.1) 62%, rgba(255, 255, 255, 0) 75%),
+    url("assets/hero-torsione.jpg");
+  background-size: cover;
+  background-position: 62% 85%;
+  animation: none;
+}
+
+.hero .hero-inner h1 {
+  color: var(--color-accent-dark);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.45);
+}
+
+.hero .hero-ctas .button--secondary {
+  color: var(--color-accent-dark);
+  border-color: var(--color-accent-dark);
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.hero .hero-ctas .button--secondary:hover {
+  background: rgba(255, 255, 255, 0.65);
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 24px;
+  }
+
+  .hero .hero-inner h1 {
+    margin-bottom: 20px;
+  }
+
+  .hero .hero-ctas {
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+
+  .hero .hero-ctas .button--secondary {
+    padding: 9px 12px;
+    font-size: 0.66rem;
+    white-space: nowrap;
+  }
+}
+
 @media (min-width: 900px) {
   .hero {
-    height: min(100vw, 1280px);
-    min-height: 0;
-    align-items: flex-start;
-    padding: 4vw 0 0;
+    padding-top: 7vh;
+    text-align: left;
+  }
+
+  .hero-inner {
+    width: 100%;
+  }
+
+  .hero .hero-inner h1 {
+    max-width: 46%;
+    margin: 0 0 32px;
+  }
+
+  .hero .hero-ctas {
+    justify-content: flex-start;
   }
 
   .hero::before {
-    background-image: linear-gradient(rgba(30, 24, 16, 0.55), rgba(30, 24, 16, 0.3) 30%, rgba(30, 24, 16, 0) 45%), url("assets/hero-torsione.jpg");
-    background-size: cover;
-    background-position: center 88%;
-    animation: none;
+    background-position: center 82%;
   }
 }
 
